@@ -25,7 +25,7 @@ Challenges Faced
 - Faced minor issue while setting up cloning in Cursor
 - Resolved by creating README directly in GitHub
 
-Repository Link
+https://github.com/skyfall166-jpg/cursor-set-up-task
 
 (Add your repo link here)
 
