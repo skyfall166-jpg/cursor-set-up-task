@@ -27,8 +27,6 @@ Challenges Faced
 
 https://github.com/skyfall166-jpg/cursor-set-up-task
 
-(Add your repo link here)
-
 Outcome
 
 Successfully completed tool setup and basic GitHub workflow. 
